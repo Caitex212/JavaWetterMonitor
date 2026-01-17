@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eclipse-userlibraries>
+  <library name="mysql-connector-j-8.0.33">
+    <archive path="/home/niels/Downloads/mysql-connector-j-8.0.33.jar" />
+  </library>
+  <library name="jSerialComm-2.10.1">
+    <archive path="/home/niels/Downloads/jSerialComm-2.10.1.jar" />
+  </library>
+</eclipse-userlibraries>
+
